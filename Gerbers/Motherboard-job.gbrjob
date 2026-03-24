@@ -5,13 +5,13 @@
       "Application": "Pcbnew",
       "Version": "9.0.7"
     },
-    "CreationDate": "2026-03-24T11:58:56-05:00"
+    "CreationDate": "2026-03-24T18:02:34-05:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
       "Name": "Motherboard",
       "GUID": "4d6f7468-6572-4626-9f61-72642e6b6963",
-      "Revision": "1.0"
+      "Revision": "1.2.1"
     },
     "Size": {
       "X": 76.05,

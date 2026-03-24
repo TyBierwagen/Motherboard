@@ -1,0 +1,11 @@
+"Id";"Designator";"Footprint";"Quantity";"Designation";"Supplier and ref";
+1;"J1,J2";"PinSocket_1x19_P2.54mm_Vertical";2;"Conn_01x19_Socket";;;
+2;"U2";"SOT-23-5";1;"LP2985-3.3";;;
+3;"J6";"microSD_HC_Hirose_DM3AT-SF-PEJM5";1;"Micro_SD_Card";;;
+4;"U1";"SOIC-16_3.9x9.9mm_P1.27mm";1;"CD74HC4050M";;;
+5;"C2";"C_0805_2012Metric";1;"10uF";;;
+6;"J3";"PinSocket_1x03_P2.54mm_Vertical";1;"Conn_01x03_Socket";;;
+7;"J5";"PinSocket_1x02_P2.54mm_Vertical";1;"Conn_01x02_Socket";;;
+8;"C1";"CP_EIA-3216-18_Kemet-A";1;"0.1uF";;;
+9;"R1";"R_0805_2012Metric";1;"1k";;;
+10;"D1";"LED_0805_2012Metric";1;"LED";;;
